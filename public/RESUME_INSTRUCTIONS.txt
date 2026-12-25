@@ -1,0 +1,10 @@
+Resume Asset Instructions
+===========================
+
+Your attached resume PDF is already served directly at:
+  /assets/aistudio/Dhanushiya_P_RESUME_03350e1f.pdf
+
+When updating your resume later in VS Code:
+1. Place your updated PDF at public/resume.pdf
+2. Update RESUME_PDF_PATH in src/data/portfolioData.ts to:
+     export const RESUME_PDF_PATH = '/resume.pdf';
